@@ -11,8 +11,8 @@ You only need **RUSE Launcher** to play mods. **RUSE Studio** is for making them
 ## Step 1: Download the Launcher
 
 1. Open the [launcher releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher) page.
-2. The newest one is at the top, marked **Latest** (for example *RUSE Launcher 0.4.8.7*).
-3. Scroll down to **Assets** under it and click **RUSE-Launcher-Setup-0.4.8.7.exe** (the version number changes; take
+2. The newest one is at the top, marked **Latest** (for example *RUSE Launcher 0.4.8.9*).
+3. Scroll down to **Assets** under it and click **RUSE-Launcher-Setup-0.4.8.9.exe** (the version number changes; take
    the `.exe` that starts with `RUSE-Launcher-Setup`). Your browser downloads it.
 
 The other files there (`RUSE-Launcher-notes.json`, *Source code*) aren't needed.
@@ -25,9 +25,16 @@ The other files there (`RUSE-Launcher-notes.json`, *Source code*) aren't needed.
 3. Click through the installer. Leave **Keep a clean copy of my game's files** ticked: the apps never change your
    game's folder, but other mod managers and hand edits can, and every modded game is built from those files. The
    copy is made the first time the app starts (a few minutes, about as much disk space as the game).
-4. Start **RUSE Launcher** (Start menu, or the desktop shortcut). It finds R.U.S.E. by itself through Steam.
-   If it says it can't: **Settings > Game folder > Choose folder…** and pick the folder that holds `RUSE.exe`
-   (usually `C:\Program Files (x86)\Steam\steamapps\common\R.U.S.E`).
+4. Start **RUSE Launcher** (Start menu, or the desktop shortcut). The first time, **Choose your language**: any of
+   eleven, the game's ten and Persian (فارسی); the language button at the top changes it any time. It finds R.U.S.E.
+   by itself through Steam. If it says it can't: **Settings > Game folder > Choose folder…** and pick the folder that
+   holds `RUSE.exe` (usually `C:\Program Files (x86)\Steam\steamapps\common\R.U.S.E`).
+
+> [!IMPORTANT]
+> **R.U.S.E. 2.0 works only with a copy of the game you own on Steam.** Before a modded game starts, the Launcher and
+> the Studio check the game folder: Steam's record of R.U.S.E. installed there, Steam's own file in it, and no files
+> that make the game run without Steam. If they can't confirm it, a box says why and what to do (Play stays off
+> until then): see [[When something goes wrong|When-Something-Goes-Wrong]].
 
 ## Step 3: Get mods
 
@@ -57,6 +64,10 @@ isn't touched.
 Pick your mod set and press **Play**. The first time, the Launcher builds a modded copy of the game (a minute or so);
 after that only what changed. Then R.U.S.E. starts, with your mods.
 
+Your modded game says **R.U.S.E. 2.0 in gold**: it opens on a battle scene, and its main menu, menus and loading
+screens carry the gold title. It's made on your PC from your own game's files the first time (a few minutes, once).
+To keep the game's own title, untick **The game's title** in **Settings**.
+
 > [!NOTE]
 > Starting R.U.S.E. from **Steam** starts the game **without** mods, as always. To play with mods, start it from the
 > Launcher's **Play**. Your Steam install is never changed.
@@ -67,6 +78,11 @@ The Launcher checks for a new version each time it starts: click **Update** when
 with "certificate verify failed", download the newest `RUSE-Launcher-Setup` from Step 1 in your browser and run it: it
 installs over the old one and keeps your mods.
 
+**Required updates:** an update marked required (an important one, such as a security fix) can't be skipped. A box
+covers the Launcher and the update installs by itself, then the Launcher opens again; until it's in, **Play** stays
+off. Without the internet, the box says so: connect and press **Try again**. The Studio does the same, with **Test in
+game**.
+
 ## Problems?
 
 | What you see | What to do |
@@ -74,9 +90,10 @@ installs over the old one and keeps your mods.
 | "Windows protected your PC" | **More info**, then **Run anyway** (Step 2). |
 | The Launcher can't find R.U.S.E. | **Settings > Game folder > Choose folder…**, the folder with `RUSE.exe`. |
 | "certificate verify failed: unable to get local issuer certificate" | Get Launcher 0.4.8.4 or newer (Step 1); see [[When something goes wrong|When-Something-Goes-Wrong]]. |
+| "unable to get issuer certificate" or "this PC doesn't trust the site's security certificate" when installing mods | Get Launcher 0.4.8.9 or newer (Step 1), or download the mod in your browser and use **Add a mod file…**; see [[When something goes wrong|When-Something-Goes-Wrong]]. |
 | The game starts without my mods | Start it with the Launcher's **Play**, not from Steam. |
 | Friends can't join my game | Everyone needs the same mods in the same order: [[Play with friends|Play-With-Friends]]. |
-| Anything else | [[When something goes wrong|When-Something-Goes-Wrong]], or ask in [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) or on the [Discord](https://discord.gg/DbufY4Jfg). |
+| Anything else | [[When something goes wrong|When-Something-Goes-Wrong]], or ask in [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) or on the [Discord](https://discord.gg/h54t5baNsC). |
 
 ## Linux and Steam Deck (through Proton)
 
@@ -89,7 +106,7 @@ close it to close the app. Not tried on Linux yet: please tell us how it goes in
 
 1. Open the [studio releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio) page. The Studio
    is a preview, so its releases are marked **Pre-release**: take the newest.
-2. Under **Assets**, click **RUSE-Studio-Setup-0.9.8.7.exe** (the newest version), run it as in Step 2.
+2. Under **Assets**, click **RUSE-Studio-Setup-0.9.8.9.exe** (the newest version), run it as in Step 2.
 3. Start **RUSE Studio**, then follow [[Your first mod|Your-First-Mod]] (10 minutes).
 
 **Next:** [[Play with friends|Play-With-Friends]]
