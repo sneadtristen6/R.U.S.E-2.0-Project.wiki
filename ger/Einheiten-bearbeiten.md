@@ -70,10 +70,21 @@ dann **Neue Einheit…** auf ihrer Seite.
 
 Die Seite der Einheit zeigt ihr **3D-Modell**: zum Drehen ziehen, zum Zoomen scrollen.
 
-- **In Blender neu bemalen:** klicke auf **In Blender öffnen** (Blender ist kostenlos; findet das Studio es nicht, bietet
+Darunter fasst **Aussehen und Bewegung** alles zusammen, wie die Einheit aussieht und sich bewegt, eine Zeile für
+jedes, in der Reihenfolge, in der du arbeitest: **Modell**, **Seine Soldaten** (ein Trupp, dessen Schützen und Soldat
+mit schwerer Waffe verschiedene Modelle haben), **Geräusche und Animation** und **Fährt in**. Jede Zeile sagt, was die
+Einheit jetzt hat, und hat eine Schaltfläche für das Übliche; **Mehr** zeigt die übrigen Optionen dieser Zeile direkt
+dort. Alles, was du änderst, wird sofort in deinem Mod gespeichert: nichts zu speichern, kein Ordner zu wählen. Neu
+bemalen, eine eigene Kopie des Modells, die Uniform eines Trupps und ein eigenes Modell sind in der Zeile **Modell**;
+Geräusche und Animationen änderst du in RUSE Decoy aus der Zeile **Geräusche und Animation** (**In RUSE Decoy
+ändern**): eine Animation nur für diese Einheit oder für alle Einheiten, die sie spielen, ein Geräusch für alle
+Einheiten, die es spielen.
+
+- **In Blender ändern:** klicke auf **In Blender öffnen** (Blender ist kostenlos; findet das Studio es nicht, bietet
   die Seite **Blender holen (kostenlos)** und **Blender auswählen…** an, um ihm zu zeigen, wo `blender.exe` liegt). Die
-  Einheit öffnet sich mit ihren Bildern, bereit zum Bemalen des Modells. Male, dann klicke auf **Zurückholen**: deine
+  Einheit öffnet sich mit ihren Bildern, bereit zum Bemalen des Modells. Male, dann klicke auf **Meine Änderungen zurückholen**: deine
   Farbe kommt in deinen Mod. Im Spiel gesehen, aus der Nähe und von weitem.
+  Eine Einheit deines Mods öffnet sich ganz, ihr Modell und ihre Bemalung unter **Was nach Blender geht** angekreuzt: Nimm das Kreuz beim Modell weg, um nur zu bemalen. Ihr ganzes Modell durch Blender ist im Spiel noch nicht ausprobiert. Schritt für Schritt: [[In Blender öffnen|In-Blender-öffnen]].
 - **Ihre Karte im Baumenü:** dreh und zoome das 3D-Modell, bis es im gestrichelten Rahmen richtig aussieht, dann
   **Diese Ansicht als Karte nehmen**. **Karte des Spiels** nimmt sie zurück. Im Spiel gesehen. Bei einer neuen Einheit
   ist die Karte ihre eigene: die Einheit, die sie kopiert, behält ihr Bild.
@@ -90,6 +101,18 @@ Die Seite der Einheit zeigt ihr **3D-Modell**: zum Drehen ziehen, zum Zoomen scr
 - **Ein eigenes Modell (neue Einheiten):** **Modell importieren…** holt ein 3D-Modell aus Blender oder einem anderen
   3D-Programm. Siehe [[Ein Modell importieren|Ein-Modell-importieren]]. Eine Einheit des Spiels behält ihr Modell: ihre Seite
   hat **Neue Einheit aus dieser…**, um die neue Einheit zu erstellen, die das Modell bekommt.
+- **Wo ihr Modell liegt:** **Mehr** in der Zeile **Modell** beginnt damit, wo dein Mod das eigene Modell der Einheit auf deinem PC aufbewahrt (oder aufbewahren wird, sobald sie eines hat), mit **Im Ordner zeigen**, um diesen Ordner zu öffnen. **Weitere Optionen** eines Trupps, unter seinen Soldaten, sagt, wo deine Blender-Dateien liegen, mit einem eigenen **Im Ordner zeigen**.
+- **Eine neue Einheit, von Anfang bis Ende:** **Neue Einheit (Modell importieren)** oben im Reiter Einheiten, wähle
+  die Einheit, von der du ausgehst (ein Panzer für einen Panzer, ein Trupp für Soldaten oder ein Pferd mit Reiter),
+  gib ihr einen Namen und klick auf **Erstellen**. Dann geh **Aussehen und Bewegung** von oben nach unten durch: ihr
+  Modell, ihre Soldaten, ihre Animationen, ihre Geräusche, ihr Lastwagen. Gib ihr eine Karte, stell Preis und Werte
+  ein und dann **Im Spiel testen**. Ein großer Mod mit vielen neuen Einheiten sind dieselben Schritte für jede: Jede
+  Einheit behält all das in deinem Mod unter ihrem eigenen Namen.
+- **Eine Einheit, die ihren Reiter trägt (ein Pferd, ein Motorrad):** ein Modell mit dem Reiter und dem, worauf er
+  reitet, auf einem Skelett, mit eigenen Animationen (mindestens Stehen, Gehen und Laufen), auf einen kopierten Trupp
+  importiert: siehe [[Ein Modell importieren|Ein-Modell-importieren]], den Teil über ein Modell mit eigenen Knochen
+  und Animationen. Der Generische Reitertrupp wurde so im Studio gemacht und im Spiel gespielt (November 2026); nichts anderes,
+  das so gemacht wurde, ist bisher im Spiel ausprobiert.
 
 ## Panzerung
 

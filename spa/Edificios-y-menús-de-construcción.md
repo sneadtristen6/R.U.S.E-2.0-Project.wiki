@@ -8,8 +8,7 @@ juego.
 ## El tablero de edificios
 
 Abre la pestaña **Naciones**: bajo cada nación, **Edificios y unidades** muestra sus edificios como filas, cada una con
-las unidades que ofrece su menú de construcción, en el orden del juego. El paso **Edificios** de un mod nuevo muestra el
-mismo tablero.
+las unidades que ofrece su menú de construcción, en el orden del juego. Junto al nombre de cada nación, **Conservar sus unidades** vuelve a poner todas sus unidades en sus menús de construcción, como en el juego, y **Empezarla vacía** las quita todas, para que llenes tú sus edificios. **Investigación**, encima de las naciones: **Sin investigación** hace que cada unidad de cada nación se pueda construir desde el principio; **Conservar la investigación del juego** devuelve su investigación a las unidades del juego. Los dos preguntan antes.
 
 - **+** añade una unidad a un edificio: una de la propia nación, una copia de la de otra nación, o una
   [[unidad de época|Unidades-de-otras-épocas]]. Una copia va a tu mod, con el nombre que le da el juego.
@@ -23,7 +22,7 @@ Cada fila dice cuántas unidades tiene. Un edificio que se queda sin nada que co
 edificios del cuartel general cuando se elige. Más de 10 unidades en un edificio, un avión en un edificio de tierra o un
 vehículo en el Aeródromo: aún sin probar en el juego.
 
-La página de una unidad en la pestaña **Unidades** dice dónde se construye («Se construye en Fábrica de tanques: puesto
+La página de una unidad en la pestaña **Unidades** dice dónde se construye («Se construye en BASE DE BLINDADOS: puesto
 2 de 6»), y **Ver en los edificios** abre su fila.
 
 ## Grupos
@@ -58,6 +57,8 @@ En la página de un edificio nuevo, **Importar modelo** pone un modelo 3D propio
 pieza del aspecto que copia: el edificio principal de una fábrica o de un cuartel general, o la pieza que elijas. Tu
 modelo toma el tamaño de esa pieza y se pone donde estaba ella; el resto del aspecto se queda. Los edificios del propio
 juego se quedan como están: crea primero un edificio nuevo a partir de uno.
+
+**Dónde lo guarda tu mod:** `files\buildings\<nombre del edificio>\`. El recuadro muestra la ruta completa en tu PC (o dónde estará, antes de que el modelo esté dentro), y **Mostrar en la carpeta** abre esa carpeta.
 
 **Su imagen en el menú de construcción:** gira y acerca el modelo hasta que se vea bien dentro del marco discontinuo, y
 luego usa esa vista. Consulta [[Importar un modelo|Importar-un-modelo]] para los modelos en general.

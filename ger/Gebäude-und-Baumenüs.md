@@ -7,8 +7,7 @@ Die Gebäude jeder Nation, was ihre Baumenüs anbieten und in welcher Reihenfolg
 ## Die Gebäudetafel
 
 Öffne den Reiter **Nationen**: unter jeder Nation zeigt **Gebäude und Einheiten** ihre Gebäude als Reihen, jede eine
-Reihe der Einheiten, die ihr Baumenü anbietet, in der Reihenfolge des Spiels. Der Schritt **Gebäude** eines neuen Mods
-zeigt dieselbe Tafel.
+Reihe der Einheiten, die ihr Baumenü anbietet, in der Reihenfolge des Spiels. Neben dem Namen jeder Nation stellt **Einheiten behalten** alle ihre eigenen Einheiten wieder in ihre Baumenüs, wie im Spiel, und **Leer beginnen** nimmt sie alle heraus, damit du ihre Gebäude selbst füllst. **Forschung**, über den Nationen: **Keine Forschung** macht jede Einheit jeder Nation von Anfang an baubar; **Die Forschung des Spiels behalten** gibt den Einheiten des Spiels ihre Forschung zurück. Beide fragen vorher.
 
 - **+** fügt einem Gebäude eine Einheit hinzu: eine der eigenen der Nation, die Kopie einer Einheit einer anderen Nation
   oder eine [[Epocheneinheit|Einheiten-aus-anderen-Epochen]]. Eine Kopie kommt in deinen Mod, so benannt wie im Spiel.
@@ -24,7 +23,7 @@ Jede Reihe sagt, wie viele Einheiten sie hat. Ein Gebäude, dem nichts zu bauen 
 Gebäudeliste des HQ. Mehr als 10 Einheiten in einem Gebäude, ein Flugzeug in einem Bodengebäude oder ein Fahrzeug am
 Flugplatz: noch nicht im Spiel ausprobiert.
 
-Die Seite einer Einheit im Reiter **Einheiten** sagt, wo sie gebaut wird („Gebaut in Panzerfabrik: Platz 2 von 6“), und
+Die Seite einer Einheit im Reiter **Einheiten** sagt, wo sie gebaut wird („Gebaut in PANZERBASIS: Platz 2 von 6“), und
 **In den Gebäuden zeigen** öffnet ihre Reihe.
 
 ## Gruppen
@@ -61,6 +60,8 @@ Auf der Seite eines neuen Gebäudes setzt **Modell importieren** ein eigenes 3D-
 eines Teils des kopierten Aussehens ein: das Hauptgebäude einer Fabrik oder eines HQ, oder das Teil, das du wählst. Dein
 Modell bekommt die Größe dieses Teils und steht, wo es stand; der Rest des Aussehens bleibt. Die eigenen Gebäude des
 Spiels bleiben, wie sie sind: mach zuerst aus einem von ihnen ein neues Gebäude.
+
+**Wo dein Mod es aufbewahrt:** `files\buildings\<Name des Gebäudes>\`. Der Kasten zeigt den ganzen Pfad auf deinem PC (oder wo es sein wird, bevor das Modell drin ist), und **Im Ordner zeigen** öffnet diesen Ordner.
 
 **Sein Bild im Baumenü:** dreh und zoom das Modell, bis es im gestrichelten Rahmen richtig aussieht, dann nimm diese
 Ansicht. Zu Modellen allgemein siehe [[Ein Modell importieren|Ein-Modell-importieren]].

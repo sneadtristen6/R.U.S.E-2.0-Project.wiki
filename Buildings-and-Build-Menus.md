@@ -7,7 +7,7 @@ Each nation's buildings, what their build menus offer and in what order, and bui
 ## The buildings board
 
 Open the **Nations** tab: under each nation, **Buildings and units** shows its buildings as rows, each a row of the
-units its build menu offers, in the game's order. A new mod's **Buildings** step shows the same board.
+units its build menu offers, in the game's order. Beside each nation's name, **Keep its units** puts every unit of its own back in its build menus, as in the game, and **Start it empty** takes them all out, so you fill its buildings yourself. **Research**, above the nations: **No research** makes every unit of every nation buildable from the start; **Keep the game's research** gives the game's units their research back. Both ask first.
 
 - **+** adds a unit to a building: one of the nation's own, a copy of another nation's, or an
   [[era unit|Units-From-Other-Eras]]. A copy goes into your mod, named as the game names it.
@@ -21,7 +21,7 @@ Each row says how many units it has. A building left with nothing to build shows
 when it's picked. More than 10 units in one building, a plane in a ground building, or a vehicle at the Airfield:
 not tried in the game yet.
 
-A unit's page on the **Units** tab says where it's built ("Built in the Tank factory: place 2 of 6"), and **Show on the
+A unit's page on the **Units** tab says where it's built ("Built in the ARMOR BASE: place 2 of 6"), and **Show on the
 board** opens its row.
 
 ## Groups
@@ -56,6 +56,8 @@ On a new building's page, **Import model** puts a 3D model of your own (.glb, .g
 the look it copies: the main building of a factory or HQ, or the piece you pick. Your model is sized to that piece and
 stands where it stood; the rest of the look stays. The game's own buildings stay as they are: make a new building from
 one first.
+
+**Where your mod keeps it:** `files\buildings\<the building's name>\`. The box shows the whole path on your PC (or where it will be, before the model is in), and **Show in folder** opens that folder.
 
 **Its picture in the build menu:** turn and zoom the model until it looks right inside the dashed frame, then use
 that view. See [[Import a model|Import-a-Model]] for models in general.

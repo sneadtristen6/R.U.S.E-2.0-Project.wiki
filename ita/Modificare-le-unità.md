@@ -67,10 +67,20 @@ poi cambiala come qualsiasi altra. Oppure scegli l'unità e scegli **Nuova unit�
 
 La pagina dell'unità mostra il suo **Modello 3D**: trascina per ruotarlo, usa la rotellina per lo zoom.
 
-- **Ridipingi in Blender:** clicca su **Apri in Blender** (Blender è gratuito; se lo Studio non lo trova, la pagina propone
+Sotto, **Aspetto e movimenti** raccoglie tutto ciò che riguarda l'aspetto e i movimenti dell'unità, una riga per ogni
+cosa, nell'ordine in cui lavori: **Modello**, **I suoi soldati** (una squadra i cui fucilieri e il soldato con arma
+pesante hanno modelli diversi), **Suoni e animazioni** e **Viaggia su**. Ogni riga dice cosa ha ora l'unità e ha un
+pulsante per la cosa più comune; **Altro** mostra lì stesso il resto delle opzioni di quella riga. Tutto ciò che cambi
+viene salvato subito nella tua mod: niente da salvare, nessuna cartella da scegliere. Ridipingere, una sua copia del
+modello, l'uniforme di una squadra e un modello tutto suo sono sulla riga **Modello**; suoni e animazioni si cambiano
+in RUSE Decoy dalla riga **Suoni e animazioni** (**Cambia in RUSE Decoy**): un'animazione solo per questa unità o per
+tutte le unità che la usano, un suono per tutte le unità che lo usano.
+
+- **Cambialo in Blender:** clicca su **Apri in Blender** (Blender è gratuito; se lo Studio non lo trova, la pagina propone
   **Scarica Blender (gratis)** e **Scegli Blender…** per mostrargli dove si trova `blender.exe`). L'unità si apre con le sue
-  immagini, pronta per dipingere sul modello. Dipingi, poi clicca su **Riporta**: la tua
+  immagini, pronta per dipingere sul modello. Dipingi, poi clicca su **Riporta le mie modifiche**: la tua
   pittura va nella tua mod. Visto in gioco, da vicino e da lontano.
+  Un'unità del tuo mod si apre intera, il suo modello e la sua pittura spuntati sotto **Cosa va in Blender**: togli la spunta al modello per dipingere soltanto. Il suo modello intero tramite Blender non è ancora provato nel gioco. Passo passo: [[Apri in Blender|Apri-in-Blender]].
 - **La sua scheda nel menu di costruzione:** ruota e ingrandisci il modello 3D finché non sta bene dentro la cornice
   tratteggiata, poi **Usa questa vista come scheda**. **Scheda del gioco** la riporta indietro. Visto in gioco. Su una nuova
   unità la scheda è sua: l'unità che copia tiene la sua immagine.
@@ -85,6 +95,17 @@ La pagina dell'unità mostra il suo **Modello 3D**: trascina per ruotarlo, usa l
 - **Un modello tutto suo (nuove unità):** **Importa modello…** porta dentro un modello 3D da Blender o da qualsiasi
   programma 3D. Vedi [[Importare un modello|Importare-un-modello]]. Un'unità del gioco tiene il suo modello: la sua pagina ha
   **Nuova unità da questa…** per creare la nuova unità su cui va il modello.
+- **Dove è tenuto il suo modello:** **Altro** della riga **Modello** comincia da dove la tua mod tiene il modello tutto suo dell'unità sul tuo PC (o lo terrà, appena ne ha uno), con **Mostra nella cartella** per aprire quella cartella. **Altre opzioni** di una squadra, sotto i suoi soldati, dice dove sono tenuti i tuoi file di Blender, con un suo **Mostra nella cartella**.
+- **Una nuova unità, dall'inizio alla fine:** **Nuova unità (importa un modello)** in cima alla scheda Unità, scegli
+  l'unità di partenza (un carro per un carro, una squadra per dei soldati o per un cavallo con cavaliere), dalle un
+  nome e clicca **Crea**. Poi scendi lungo **Aspetto e movimenti**: il suo modello, i suoi soldati, le sue animazioni,
+  i suoi suoni, il suo camion. Dalle una scheda, imposta prezzo e valori, poi **Prova in gioco**. Una grande mod con
+  tante nuove unità sono gli stessi passi per ognuna: ogni unità tiene tutto questo nella tua mod sotto il suo nome.
+- **Un'unità che porta il suo cavaliere (un cavallo, una moto):** un solo modello con il cavaliere e ciò che cavalca
+  su uno stesso scheletro, con le sue animazioni (almeno fermo, camminata e corsa), importato su una squadra copiata:
+  vedi [[Importare un modello|Importare-un-modello]], la parte su un modello con ossa e animazioni proprie. La Horse
+  Squad è stata fatta così nello Studio e giocata in gioco (novembre 2026); nient'altro fatto così è ancora stato
+  provato in gioco.
 
 ## Corazza
 

@@ -7,7 +7,7 @@ Budovy každého národa, co jejich nabídky stavby nabízejí a v jakém pořad
 ## Tabule budov
 
 Otevřete záložku **Národy**: pod každým národem ukazuje **Budovy a jednotky** jeho budovy jako řady, každou jako řadu
-jednotek, které nabízí její nabídka stavby, v pořadí hry. Krok **Budovy** nového modu ukazuje stejnou tabuli.
+jednotek, které nabízí její nabídka stavby, v pořadí hry. Vedle názvu každého národa **Ponechat jednotky** vrátí všechny jeho jednotky do nabídek stavby, jako ve hře, a **Začít prázdný** je všechny odebere, abyste jeho budovy naplnili sami. **Výzkum**, nad národy: **Bez výzkumu** umožní stavět každou jednotku každého národa od začátku; **Ponechat výzkum ze hry** vrátí jednotkám hry jejich výzkum. Obojí se nejdřív zeptá.
 
 - **+** přidá jednotku do budovy: vlastní jednotku národa, kopii jednotky jiného národa, nebo
   [[jednotku éry|Jednotky-z-jiných-období]]. Kopie jde do vašeho modu, pojmenovaná tak, jak ji pojmenovává hra.
@@ -20,7 +20,7 @@ Každá řada říká, kolik má jednotek. Budova, které nezbylo nic ke stavěn
 velitelství. Víc než 10 jednotek v jedné budově, letadlo v pozemní budově nebo vozidlo na Letišti: zatím nevyzkoušeno
 ve hře.
 
-Stránka jednotky v záložce **Jednotky** říká, kde se staví („Staví se v továrně na tanky: místo 2 z 6“), a **Ukázat
+Stránka jednotky v záložce **Jednotky** říká, kde se staví („Staví se v budově TANKOVÁ ZÁKLADNA: místo 2 z 6“), a **Ukázat
 v budovách** otevře její řadu.
 
 ## Skupiny
@@ -54,6 +54,8 @@ Na stránce nové budovy dá **Importovat model** vlastní 3D model (.glb, .gltf
 který kopíruje: hlavní budovy továrny nebo velitelství, nebo dílu, který vyberete. Váš model dostane velikost toho dílu
 a stojí tam, kde stál on; zbytek vzhledu zůstane. Vlastní budovy hry zůstanou, jak jsou: nejdřív z jedné udělejte
 novou budovu.
+
+**Kde ho váš mod má:** `files\buildings\<název budovy>\`. Rámeček ukazuje celou cestu ve vašem počítači (nebo kde bude, než bude model uvnitř) a **Ukázat ve složce** tu složku otevře.
 
 **Její obrázek v nabídce stavby:** otáčejte a přibližujte model, dokud uvnitř čárkovaného rámečku nevypadá správně, pak
 ten pohled použijte. O modelech obecně viz [[Import modelu|Import-modelu]].

@@ -16,16 +16,9 @@ to ve hře.
 Studio se otevře na obrazovce **Co chcete udělat?**: **Pokračovat v modu**, **Začít nový mod** nebo **Přeskočit**
 (zaškrtněte **Tuto obrazovku vždy přeskočit** a od té doby půjdete rovnou do záložek; Nastavení ji vrátí).
 
-1. Klikněte na **Začít nový mod**. Jeho kroky se ukazují v liště nahoře, s tlačítky **Zpět** a **Další**:
-   - **Název:** napište název, například `cheap-sherman` (název, který hráči uvidí v Launcheru).
-   - **Národy:** u každého národa **Ponechat jednotky** (jeho nabídky stavby jako ve hře) nebo **Začít prázdný**.
-     **Změnit** dá národu nový název a vlajku ([[Změna jednoho národa v jiný|Změna-jednoho-národa-v-jiný]]).
-   - **Výzkum:** **Ponechat výzkum ze hry**, **Bez výzkumu** (každou jednotku lze stavět hned od začátku) nebo
-     **Vlastní**.
-   - **Budovy:** budovy každého národa a co staví ([[Budovy a nabídky stavby|Budovy-a-nabídky-stavby]]).
-   - **Co dál:** zaškrtněte, co chcete změnit potom (hodnoty jednotek, nastavení AI a hráčů, hudbu a zvuky, jakoukoli
-     jinou hodnotu); každá věc se otevře jako vlastní záložka. Pro tento návod zaškrtněte **Hodnoty jednotek**.
-2. Ponechte jednotky a výzkum ze hry a mačkejte **Další**, dokud se neotevře záložka Jednotky.
+1. Klikněte na **Začít nový mod**.
+2. Napište název, například `cheap-sherman` (název, který hráči uvidí v Launcheru), a klikněte na **Vytvořit**. Studio
+   se otevře s vaším novým modem.
 
 Už jste ve Studiu? Nabídka **Mod** v záhlaví má také **Nový mód…**: napište název a klikněte na **Vytvořit**.
 
@@ -41,7 +34,7 @@ Od této chvíle se vše, co změníte, ukládá do tohoto modu, nikdy do hry.
 
 1. Klikněte na **Vyzkoušet ve hře** (záhlaví). Studio zkontroluje mod, sestaví upravenou kopii (jednu pro celé PC, `RUSE-Instances\Modded game` na disku hry, nebo složku, kterou jste zvolili v Nastavení) a spustí R.U.S.E.
 2. V hlavní nabídce hry klikněte na **BITVY** (volná hra proti počítači), vyberte jakoukoli mapu, hrajte za USA a
-   otevřete továrnu na tanky: Sherman stojí $1.
+   otevřete budovu **TANKOVÁ ZÁKLADNA**: Sherman stojí $1.
 
 > [!TIP]
 > Pokud se místo toho pod záhlavím objeví červená lišta, kontrola modu našla chybu v souboru vašeho modu. Viz

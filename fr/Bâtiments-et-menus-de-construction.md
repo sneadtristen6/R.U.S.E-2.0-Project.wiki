@@ -9,8 +9,7 @@ vous. Vu en jeu.
 ## Le tableau des bâtiments
 
 Ouvrez l'onglet **Nations** : sous chaque nation, **Bâtiments et unités** montre ses bâtiments en lignes, chacune une
-rangée des unités que propose son menu de construction, dans l'ordre du jeu. L'étape **Bâtiments** d'un nouveau mod
-montre le même tableau.
+rangée des unités que propose son menu de construction, dans l'ordre du jeu. À côté du nom de chaque nation, **Garder ses unités** remet toutes ses unités dans ses menus de construction, comme dans le jeu, et **La vider** les retire toutes, pour que vous remplissiez vous-même ses bâtiments. **Recherche**, au-dessus des nations : **Aucune recherche** rend chaque unité de chaque nation constructible dès le départ ; **Garder les recherches du jeu** rend leur recherche aux unités du jeu. Les deux demandent d'abord.
 
 - **+** ajoute une unité à un bâtiment : une unité de la nation elle-même, une copie de celle d'une autre nation, ou une
   [[unité d'époque|Unités-des-autres-époques]]. Une copie va dans votre mod, nommée comme le jeu la nomme.
@@ -26,7 +25,7 @@ Chaque ligne dit combien d'unités elle a. Un bâtiment laissé sans rien à con
 bâtiments du QG quand on le choisit. Plus de 10 unités dans un bâtiment, un avion dans un bâtiment terrestre, ou un
 véhicule à l'aérodrome : pas encore essayé en jeu.
 
-La page d'une unité dans l'onglet **Unités** dit où elle est construite (« Construite dans Tank factory : place 2 sur
+La page d'une unité dans l'onglet **Unités** dit où elle est construite (« Construite dans BASE DE BLINDES : place 2 sur
 6 »), et **Voir dans les bâtiments** ouvre sa ligne.
 
 ## Groupes
@@ -62,6 +61,8 @@ Sur la page d'un nouveau bâtiment, **Importer un modèle** met un modèle 3D à
 d'une pièce de l'apparence qu'il copie : le bâtiment principal d'une usine ou d'un QG, ou la pièce que vous choisissez.
 Votre modèle est mis à la taille de cette pièce et se tient là où elle se tenait ; le reste de l'apparence reste. Les
 bâtiments du jeu lui-même restent tels quels : créez d'abord un nouveau bâtiment à partir de l'un d'eux.
+
+**Où votre mod le garde :** `files\buildings\<nom du bâtiment>\`. La boîte affiche le chemin complet sur votre PC (ou l'endroit où il sera, avant que le modèle soit en place), et **Afficher dans le dossier** ouvre ce dossier.
 
 **Son image dans le menu de construction :** tournez et zoomez le modèle jusqu'à ce qu'il rende bien dans le cadre en
 pointillés, puis utilisez cette vue. Voir [[Importer un modèle|Importer-un-modèle]] pour les modèles en général.

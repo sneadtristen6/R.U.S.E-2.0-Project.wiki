@@ -66,10 +66,19 @@ na **Vytvořit**; pak ji měňte jako kteroukoli jinou. Nebo vyberte jednotku a 
 
 Stránka jednotky ukazuje její **3D model**: tažením ho otočíte, kolečkem myši přiblížíte.
 
-- **Přebarvení v Blenderu:** klikněte na **Otevřít v Blenderu** (Blender je zdarma; pokud ho Studio nenajde, stránka
+Pod ním **Vzhled a pohyb** shromažďuje vše o tom, jak jednotka vypadá a jak se pohybuje, řádek pro každou věc, v
+pořadí, v jakém pracujete: **Model**, **Jeho vojáci** (družstvo, jehož střelci a voják s těžkou zbraní mají různé
+modely), **Zvuky a animace** a **Jezdí v**. Každý řádek říká, co jednotka teď má, a má jedno tlačítko pro obvyklou
+věc; **Více** ukáže přímo tam zbytek možností řádku. Vše, co změníte, se hned uloží do vašeho modu: nic k ukládání,
+žádná složka k vybírání. Přemalování, vlastní kopie modelu, uniforma družstva a vlastní model jsou na řádku **Model**;
+zvuky a animace se mění v RUSE Decoy z řádku **Zvuky a animace** (**Změnit v RUSE Decoy**): animace jen pro tuto
+jednotku, nebo pro všechny jednotky, které ji hrají, zvuk pro všechny jednotky, které ho hrají.
+
+- **Změnit v Blenderu:** klikněte na **Otevřít v Blenderu** (Blender je zdarma; pokud ho Studio nenajde, stránka
   nabídne **Získat Blender (zdarma)** a **Vybrat Blender…**, kterým mu ukážete, kde je `blender.exe`). Jednotka se
-  otevře se svými obrázky, připravená k malování na model. Malujte, pak klikněte na **Přenést zpět**: vaše
+  otevře se svými obrázky, připravená k malování na model. Malujte, pak klikněte na **Přenést moje změny**: vaše
   malba přejde do vašeho modu. Viděno ve hře, zblízka i zdálky.
+  Jednotka tvého modu se otevře celá, její model a barvy zaškrtnuté v **Co jde do Blenderu**: odškrtni model, abys jen maloval. Celý její model přes Blender ještě nebyl vyzkoušen ve hře. Krok za krokem: [[Otevřít v Blenderu|Otevřít-v-Blenderu]].
 - **Její karta v nabídce stavby:** otáčejte a přibližujte 3D model, dokud uvnitř čárkovaného rámečku nevypadá správně,
   pak **Použít tento pohled jako kartu**. **Karta ze hry** ji vrátí. Viděno ve hře. Nová jednotka má vlastní kartu:
   jednotka, kterou kopíruje, si ponechá svůj obrázek.
@@ -84,6 +93,16 @@ Stránka jednotky ukazuje její **3D model**: tažením ho otočíte, kolečkem 
 - **Vlastní model (nové jednotky):** **Importovat model…** přinese 3D model z Blenderu nebo jakéhokoli 3D nástroje.
   Viz [[Import modelu|Import-modelu]]. Jednotka hry si ponechá svůj model: její stránka má **Nová jednotka
   z této…**, kterou vytvoříte novou jednotku, na kterou model přijde.
+- **Kde je její model uložený:** **Více** na řádku **Model** začíná tím, kde váš mod má vlastní model jednotky ve vašem počítači (nebo ho mít bude, jakmile nějaký dostane), s **Ukázat ve složce**, které tu složku otevře. **Další možnosti** družstva, pod jeho vojáky, řeknou, kde jsou vaše soubory z Blenderu, s vlastním **Ukázat ve složce**.
+- **Nová jednotka od začátku do konce:** **Nová jednotka (import modelu)** nahoře na záložce Jednotky, vyberte výchozí
+  jednotku (tank pro tank, družstvo pro vojáky nebo pro koně s jezdcem), pojmenujte ji a klikněte na **Vytvořit**. Pak
+  projděte **Vzhled a pohyb** shora dolů: její model, její vojáky, její animace, její zvuky, její nákladní auto. Dejte
+  jí kartu, nastavte cenu a hodnoty a pak **Vyzkoušet ve hře**. Velký mod s mnoha novými jednotkami jsou stejné kroky
+  pro každou: každá jednotka má to vše ve vašem modu pod svým vlastním názvem.
+- **Jednotka, která nese svého jezdce (kůň, motocykl):** jeden model s jezdcem a tím, na čem jede, na jedné kostře, s
+  vlastními animacemi (alespoň stání, chůze a běh), importovaný na kopírované družstvo: viz [[Import
+  modelu|Import-modelu]], část o modelu s vlastními kostmi a animacemi. Univerzální jízdní družstvo bylo takto uděláno ve Studiu a hráno
+  ve hře (listopad 2026); nic jiného takto udělaného zatím ve hře vyzkoušeno nebylo.
 
 ## Pancéřování
 

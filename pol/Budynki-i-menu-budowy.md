@@ -7,8 +7,7 @@ Budynki każdej nacji, to, co oferują ich menu budowy i w jakiej kolejności, o
 ## Tablica budynków
 
 Otwórz zakładkę **Nacje**: pod każdą nacją **Budynki i jednostki** pokazuje jej budynki jako wiersze, każdy będący
-rzędem jednostek, które oferuje menu budowy tego budynku, w kolejności z gry. Krok **Budynki** nowego moda pokazuje tę
-samą tablicę.
+rzędem jednostek, które oferuje menu budowy tego budynku, w kolejności z gry. Obok nazwy każdej nacji **Zachowaj jednostki** przywraca wszystkie jej jednostki do menu budowy, jak w grze, a **Zacznij pusty** usuwa je wszystkie, żebyś sam zapełnił jej budynki. **Badania**, nad nacjami: **Bez badań** sprawia, że każdą jednostkę każdej nacji można budować od początku; **Zachowaj badania z gry** przywraca jednostkom z gry ich badania. Oba najpierw pytają.
 
 - **+** dodaje jednostkę do budynku: jedną z własnych jednostek nacji, kopię jednostki innej nacji albo
   [[jednostkę z innej epoki|Jednostki-z-innych-epok]]. Kopia trafia do twojego moda, nazwana tak, jak nazywa ją gra.
@@ -22,7 +21,7 @@ Każdy wiersz mówi, ile ma jednostek. Budynek, któremu nie zostało nic do bud
 listę budynków kwatery głównej. Więcej niż 10 jednostek w jednym budynku, samolot w budynku lądowym albo pojazd na
 Lotnisku: jeszcze nie sprawdzone w grze.
 
-Strona jednostki w zakładce **Jednostki** mówi, gdzie jest budowana („Budowana w budynku Fabryka czołgów: miejsce 2
+Strona jednostki w zakładce **Jednostki** mówi, gdzie jest budowana („Budowana w budynku BAZA CZOŁGÓW: miejsce 2
 z 6”), a **Pokaż w budynkach** otwiera jej wiersz.
 
 ## Grupy
@@ -56,6 +55,8 @@ Na stronie nowego budynku **Importuj model…** wstawia własny model 3D (.glb, 
 wyglądu, który kopiuje: głównego budynku fabryki lub kwatery głównej albo części, którą wybierzesz. Twój model dostaje
 rozmiar tej części i stoi tam, gdzie ona stała; reszta wyglądu zostaje. Własne budynki gry pozostają takie, jakie są:
 najpierw zrób z jednego z nich nowy budynek.
+
+**Gdzie trzyma go twój mod:** `files\buildings\<nazwa budynku>\`. Ramka pokazuje pełną ścieżkę na twoim komputerze (albo gdzie będzie, zanim model trafi do środka), a **Pokaż w folderze** otwiera ten folder.
 
 **Jego obraz w menu budowy:** obracaj i przybliżaj model, aż będzie dobrze wyglądał w przerywanej ramce, potem użyj
 tego widoku. Zobacz [[Importowanie modelu|Importowanie-modelu]], by dowiedzieć się o modelach ogólnie.
