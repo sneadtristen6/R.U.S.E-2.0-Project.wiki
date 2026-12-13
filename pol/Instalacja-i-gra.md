@@ -12,8 +12,8 @@ strony).
 ## Krok 1: Pobierz Launcher
 
 1. Otwórz stronę [wydań launchera](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher).
-2. Najnowsze jest na górze, oznaczone **Latest** (na przykład *RUSE Launcher 0.4.8.23*).
-3. Przewiń w dół do **Assets** pod nim i kliknij **RUSE-Launcher-Setup-0.4.8.23.exe** (numer wersji się zmienia; weź plik
+2. Najnowsze jest na górze, oznaczone **Latest** (na przykład *RUSE Launcher 1.0.0*).
+3. Przewiń w dół do **Assets** pod nim i kliknij **RUSE-Launcher-Setup-1.0.0.exe** (numer wersji się zmienia; weź plik
    `.exe`, który zaczyna się od `RUSE-Launcher-Setup`). Twoja przeglądarka go pobierze.
 
 Pozostałe pliki (`RUSE-Launcher-notes.json`, *Source code*) nie są potrzebne.
@@ -22,7 +22,7 @@ Pozostałe pliki (`RUSE-Launcher-notes.json`, *Source code*) nie są potrzebne.
 
 1. Otwórz pobrany plik (zwykle w folderze **Pobrane**).
 2. **„System Windows ochronił ten komputer”?** Kliknij **Więcej informacji**, potem **Uruchom mimo to**. Aplikacja jest
-   nowa dla sprawdzania reputacji Windows; jej kod jest publiczny na tym GitHubie.
+   nowa dla sprawdzania reputacji Windows.
 3. Przejdź przez instalator. Zostaw zaznaczone **Zachowaj czystą kopię plików gry**: aplikacje nigdy nie zmieniają
    folderu twojej gry, chyba że poprosisz je o przywrócenie go z tej kopii, ale inne menedżery modów i ręczne zmiany
    mogą to zrobić, a każda gra z modami jest budowana z tych plików. Kopia powstaje przy pierwszym uruchomieniu
@@ -48,8 +48,8 @@ Każdy plik jest pobierany i sprawdzany z listą, zanim trafi do twojej bibliote
 
 **Z pliku, który ktoś udostępnił:** kliknij **Dodaj plik moda…** i wybierz plik albo przeciągnij go na okno. Launcher
 przyjmuje:
-- `.rusemod`: zrobione w RUSE Studio;
-- `.rmod`: zrobione dla RUSE Mod Manager LittleGroove'a;
+- `.rdepot`: zrobione w RUSE Studio (mod ze Studia sprzed 1.0 kończy się na `.rusemod` i też jest przyjmowany);
+- `.rmod`: starszy mod, przerabiany na nową postać przy dodaniu (twój plik się nie zmienia);
 - `.zip`: spakowany folder moda.
 
 Najpierw sprawdza plik: plik, który nie jest modem albo zawiera program, jest odrzucany z podaniem powodu.
@@ -122,7 +122,7 @@ gry i zamknij je, by zamknąć aplikację. Jeszcze nie testowane na Linuksie: na
 
 1. Otwórz stronę [wydań Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio). Studio jest
    wersją zapoznawczą, więc jego wydania są oznaczone **Pre-release**: weź najnowsze.
-2. W **Assets** kliknij **RUSE-Studio-Setup-0.9.8.23.exe** (najnowsza wersja) i uruchom go jak w kroku 2.
+2. W **Assets** kliknij **RUSE-Studio-Setup-1.0.0.exe** (najnowsza wersja) i uruchom go jak w kroku 2.
 3. Uruchom **RUSE Studio**, potem postępuj według [[Twój pierwszy mod|Twój-pierwszy-mod]] (10 minut).
 
 **Dalej:** [[Gra ze znajomymi|Gra-ze-znajomymi]]

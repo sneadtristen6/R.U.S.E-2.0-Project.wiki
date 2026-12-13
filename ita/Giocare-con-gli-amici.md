@@ -10,9 +10,6 @@ Ogni giocatore ha bisogno delle **stesse mod nello stesso ordine**, altrimenti l
    nuovo set di mod con le stesse mod nello stesso ordine.
 4. Tutti premono **Gioca**, e l'host prepara la partita come al solito.
 
-> [!TIP]
-> Il testo è nello stesso formato che RUSE-Mod-Manager copia e legge, quindi anche gli amici che usano quello possono unirsi.
-
 ## Controllare di avere lo stesso gioco: i codici partita
 
 Un **codice partita** è un codice breve fatto dal tuo gioco moddato: lo stesso codice vuol dire lo stesso gioco (la

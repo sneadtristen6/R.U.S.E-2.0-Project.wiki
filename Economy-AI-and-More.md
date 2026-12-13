@@ -1,8 +1,8 @@
-# Economy, AI and more: LittleGroove's tools
+# Economy, AI and more
 
 > **For:** modders · **You need:** RUSE Studio 0.9.8.1 or later and a mod · **Takes:** as long as you like
 
-LittleGroove's RUSE-Mod-Manager had tools the Studio didn't. They're in the Studio now, each in your own mod: a change
+These tools are in the Studio, each in your own mod: a change
 is saved there at once, and the game's files are never touched.
 
 ## AI and player settings tab

@@ -1,8 +1,8 @@
-# Ekonomia, SI i nie tylko: narzędzia LittleGroove'a
+# Ekonomia, SI i nie tylko
 
 > **Dla:** modderów · **Potrzebujesz:** RUSE Studio 0.9.8.1 lub nowszego i moda · **Czas:** tyle, ile chcesz
 
-RUSE-Mod-Manager LittleGroove'a miał narzędzia, których Studio nie miało. Teraz są w Studio, każde w twoim własnym modzie:
+Te narzędzia są w Studio, każde w twoim własnym modzie:
 zmiana jest tam zapisywana od razu, a pliki gry nigdy nie są ruszane.
 
 ## Zakładka Ustawienia SI i graczy

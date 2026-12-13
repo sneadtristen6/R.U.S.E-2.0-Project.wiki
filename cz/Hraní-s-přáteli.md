@@ -10,9 +10,6 @@ Každý hráč potřebuje **stejné mody ve stejném pořadí**, jinak si hry ne
    nová sada modů se stejnými mody ve stejném pořadí.
 4. Všichni stisknou **Hrát** a hostitel založí hru jako obvykle.
 
-> [!TIP]
-> Text má stejný formát, jaký kopíruje a čte RUSE-Mod-Manager, takže se mohou přidat i přátelé, kteří ho používají.
-
 ## Ověř, že máte stejnou hru: kódy hry
 
 **Kód hry** je krátký kód vytvořený z tvé hry s mody: stejný kód znamená stejnou hru (stejnou verzi hry, stejné mody a

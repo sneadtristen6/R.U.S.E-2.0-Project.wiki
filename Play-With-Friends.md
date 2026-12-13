@@ -10,9 +10,6 @@ Every player needs the **same mods in the same order**, or the game won't match.
    with the same mods in the same order.
 4. Everyone presses **Play**, and the host sets up the game as usual.
 
-> [!TIP]
-> The text is the same format RUSE-Mod-Manager copies and reads, so friends using it can join too.
-
 ## Check you have the same game: join codes
 
 A **join code** is a short code made from your modded game: the same code means the same game (the same game version,

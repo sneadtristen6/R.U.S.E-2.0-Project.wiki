@@ -11,8 +11,8 @@ Ke hraní modů potřebujete jen **RUSE Launcher**. **RUSE Studio** je na jejich
 ## Krok 1: Stáhněte Launcher
 
 1. Otevřete stránku [vydání launcheru](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher).
-2. Nejnovější je nahoře, označené **Latest** (například *RUSE Launcher 0.4.8.23*).
-3. Sjeďte pod ním dolů k **Assets** a klikněte na **RUSE-Launcher-Setup-0.4.8.23.exe** (číslo verze se mění; vezměte
+2. Nejnovější je nahoře, označené **Latest** (například *RUSE Launcher 1.0.0*).
+3. Sjeďte pod ním dolů k **Assets** a klikněte na **RUSE-Launcher-Setup-1.0.0.exe** (číslo verze se mění; vezměte
    `.exe`, který začíná na `RUSE-Launcher-Setup`). Prohlížeč ho stáhne.
 
 Ostatní soubory tam (`RUSE-Launcher-notes.json`, *Source code*) nepotřebujete.
@@ -21,7 +21,7 @@ Ostatní soubory tam (`RUSE-Launcher-notes.json`, *Source code*) nepotřebujete.
 
 1. Otevřete stažený soubor (obvykle ve složce **Stažené soubory**).
 2. **„Systém Windows ochránil váš počítač“?** Klikněte na **Další informace**, pak na **Přesto spustit**. Aplikace je
-   pro kontrolu pověsti ve Windows nová; její kód je veřejný tady na GitHubu.
+   pro kontrolu pověsti ve Windows nová.
 3. Proklikejte se instalátorem. Nechte zaškrtnuté **Uchovat čistou kopii souborů hry**: aplikace nikdy nemění složku
    vaší hry, pokud je nepožádáte, aby ji obnovily z této kopie, ale jiní správci modů a ruční úpravy ji změnit mohou a
    každá hra s mody se sestavuje z těchto souborů. Kopie se vytvoří při prvním spuštění aplikace (několik minut, zhruba
@@ -46,8 +46,8 @@ Ostatní soubory tam (`RUSE-Launcher-notes.json`, *Source code*) nepotřebujete.
 
 **Ze souboru, který někdo sdílel:** klikněte na **Přidat soubor módu…** a vyberte soubor, nebo ho přetáhněte do okna.
 Launcher bere:
-- `.rusemod`: vytvořený v RUSE Studiu;
-- `.rmod`: vytvořený pro RUSE Mod Manager od LittleGroove;
+- `.rdepot`: vytvořený v RUSE Studiu (mod ze Studia před verzí 1.0 končí na `.rusemod` a přijme se také);
+- `.rmod`: starší mod, při přidání převedený do nové podoby (váš soubor se nezmění);
 - `.zip`: zabalenou složku modu.
 
 Nejdřív soubor zkontroluje: soubor, který není mod nebo který obsahuje program, odmítne a uvede důvod.
@@ -120,7 +120,7 @@ v [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions
 
 1. Otevřete stránku [vydání studia](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio). Studio
    je ukázková verze, proto jsou jeho vydání označená **Pre-release**: vezměte nejnovější.
-2. Pod **Assets** klikněte na **RUSE-Studio-Setup-0.9.8.23.exe** (nejnovější verze) a spusťte ho jako v kroku 2.
+2. Pod **Assets** klikněte na **RUSE-Studio-Setup-1.0.0.exe** (nejnovější verze) a spusťte ho jako v kroku 2.
 3. Spusťte **RUSE Studio**, pak postupujte podle [[Váš první mod|Váš-první-mod]] (10 minut).
 
 **Další:** [[Hraní s přáteli|Hraní-s-přáteli]]

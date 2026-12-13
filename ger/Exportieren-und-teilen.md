@@ -9,7 +9,7 @@
 3. Wähle, wo gespeichert wird. Das Studio baut den Mod einmal auf deinem Spiel, um die Spielversion festzuhalten, auf der
    er gemacht wurde, und seinen **Fingerabdruck** (ein kurzer Code, der für alle mit denselben Mods gleich ist), und
    speichert dann eine Datei:
-   `<your-mod>-<version>.rusemod`.
+   `<your-mod>-<version>.rdepot`.
 
 Diese Datei ist alles, was ein Spieler braucht: er fügt sie im RUSE Launcher hinzu ([[Installieren und spielen|Installieren-und-spielen]]).
 
@@ -31,13 +31,13 @@ Einen Mod gemacht? Füg ihn der Liste hinzu und werde Mitwirkender. Der Reiter *
 zeigt die Mods der Liste unter [sneadtristen6/Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods), und Spieler
 installieren sie mit einem Klick (neuen Spielern werden sie beim ersten Start des Launchers angeboten):
 
-1. Lade die `.rusemod` hoch (ein GitHub-Release ist am einfachsten: das deines eigenen Repositorys oder das der Liste).
+1. Lade die `.rdepot` hoch (ein GitHub-Release ist am einfachsten: das deines eigenen Repositorys oder das der Liste).
 2. Öffne einen Pull Request an [sneadtristen6/Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods), der den Eintrag
    deines Mods zu `index.toml` hinzufügt: füge den Eintrag ein, den Teilen Sie Ihren Mod zeigt, und setz den Link der
    Datei in `download`. Größe und SHA-256 müssen die sein, die der Export gezeigt hat: der Launcher lehnt einen Download
    ab, der nicht passt, damit niemand deine Datei gegen eine andere austauschen kann.
 3. Oder poste ihn in [Discussions > Mods & maps](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) mit
-   einem Screenshot und dem, was er ändert (zieh die `.rusemod` in den Beitrag), und er wird für dich in die Liste
+   einem Screenshot und dem, was er ändert (zieh die `.rdepot` in den Beitrag), und er wird für dich in die Liste
    aufgenommen.
 
 Ein Cheat oder ein Testwerkzeug (kostenlose Einheiten, sofortiges Bauen...) bekommt den Tag `"cheat"`: der Launcher
@@ -53,8 +53,7 @@ Das genaue Format des Eintrags:
 Im Mod-Menü des Studios listet **Installierten Mod bearbeiten…** jeden Mod, den der Launcher hat (mit einem Suchfeld).
 Dein eigener öffnet sein Projekt. Der Mod eines anderen wird zu einer Kopie, die dir gehört, mit einem eigenen Namen (er
 kann nicht den Namen des Originals tragen): deine Änderungen kommen dort hinein, und ein Update des Originals löscht sie
-nie. Ein Mod des RUSE Mod Manager (`.rmod`) wird in seiner Kopie umgewandelt, sodass seine Wertänderungen zu
-Studio-Änderungen werden, die du ändern kannst.
+nie.
 
 ## Den Ordner eines Mods zeigen oder einen Mod löschen
 
@@ -71,7 +70,7 @@ Skripte, die auf einem PC laufen) werden von beiden Apps abgelehnt.
 
 ## Gute Gewohnheiten
 
-- Behalte deinen Mod-Ordner: die `.rusemod` ist für Spieler, der Ordner ist das, was das Studio bearbeitet.
+- Behalte deinen Mod-Ordner: die `.rdepot` ist für Spieler, der Ordner ist das, was das Studio bearbeitet.
 - Sag in deinem Beitrag, welche anderen Mods deiner braucht oder mit welchen er sich nicht verträgt.
 - Nenne die Leute, auf deren Arbeit du aufbaust.
 

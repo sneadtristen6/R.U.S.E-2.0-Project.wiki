@@ -11,8 +11,8 @@ Per giocare con le mod ti serve solo **RUSE Launcher**. **RUSE Studio** serve a 
 ## Passo 1: scarica il Launcher
 
 1. Apri la pagina delle [release del launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher).
-2. La più recente è in cima, segnata **Latest** (per esempio *RUSE Launcher 0.4.8.23*).
-3. Scorri fino ad **Assets** sotto di essa e clicca su **RUSE-Launcher-Setup-0.4.8.23.exe** (il numero di versione cambia;
+2. La più recente è in cima, segnata **Latest** (per esempio *RUSE Launcher 1.0.0*).
+3. Scorri fino ad **Assets** sotto di essa e clicca su **RUSE-Launcher-Setup-1.0.0.exe** (il numero di versione cambia;
    prendi il `.exe` che inizia con `RUSE-Launcher-Setup`). Il tuo browser lo scarica.
 
 Gli altri file che trovi lì (`RUSE-Launcher-notes.json`, *Source code*) non servono.
@@ -21,7 +21,7 @@ Gli altri file che trovi lì (`RUSE-Launcher-notes.json`, *Source code*) non ser
 
 1. Apri il file che hai scaricato (di solito nella cartella **Download**).
 2. **«Windows ha protetto il PC»?** Clicca su **Ulteriori informazioni**, poi su **Esegui comunque**. L'app è nuova per il
-   controllo della reputazione di Windows; il suo codice è pubblico su questo GitHub.
+   controllo della reputazione di Windows.
 3. Procedi con l'installazione. Lascia spuntato **Conserva una copia pulita dei file del gioco**: le app non cambiano
    mai la cartella del gioco a meno che tu chieda loro di ripristinarla da questa copia, ma altri gestori di mod e le
    modifiche a mano possono farlo, e ogni gioco moddato è costruito da quei file. La copia viene fatta la prima volta
@@ -48,8 +48,8 @@ file viene scaricato e confrontato con l'elenco prima di entrare nella tua libre
 
 **Da un file che qualcuno ha condiviso:** clicca su **Aggiungi un file di mod…** e scegli il file, oppure trascinalo sulla
 finestra. Il Launcher accetta:
-- `.rusemod`: creato con RUSE Studio;
-- `.rmod`: creato per RUSE Mod Manager di LittleGroove;
+- `.rdepot`: creato con RUSE Studio (una mod dello Studio di prima della 1.0 finisce in `.rusemod` ed è accettata anche lei);
+- `.rmod`: una mod più vecchia, rifatta nella nuova forma quando la aggiungi (il tuo file non viene cambiato);
 - `.zip`: una cartella di mod compressa.
 
 Prima controlla il file: un file che non è una mod, o che contiene un programma, viene rifiutato e ti dice il motivo.
@@ -122,7 +122,7 @@ chiudilo per chiudere l'app. Non ancora provato su Linux: per favore raccontaci 
 
 1. Apri la pagina delle [release dello Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio). Lo
    Studio è un'anteprima, quindi le sue release sono segnate **Pre-release**: prendi la più recente.
-2. Sotto **Assets**, clicca su **RUSE-Studio-Setup-0.9.8.23.exe** (la versione più recente) e avvialo come nel Passo 2.
+2. Sotto **Assets**, clicca su **RUSE-Studio-Setup-1.0.0.exe** (la versione più recente) e avvialo come nel Passo 2.
 3. Avvia **RUSE Studio**, poi segui [[La tua prima mod|La-tua-prima-mod]] (10 minuti).
 
 **Avanti:** [[Giocare con gli amici|Giocare-con-gli-amici]]

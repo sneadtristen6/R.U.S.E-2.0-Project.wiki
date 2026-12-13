@@ -1,8 +1,8 @@
-# Économie, IA et plus : les outils de LittleGroove
+# Économie, IA et plus
 
 > **Pour :** les moddeurs · **Il vous faut :** RUSE Studio 0.9.8.1 ou plus récent, et un mod · **Durée :** autant que vous voulez
 
-Le RUSE-Mod-Manager de LittleGroove avait des outils que le Studio n'avait pas. Ils sont dans le Studio maintenant, chacun
+Ces outils sont dans le Studio, chacun
 dans votre propre mod : un changement y est enregistré tout de suite, et les fichiers du jeu ne sont jamais touchés.
 
 ## L'onglet Réglages de l'IA et des joueurs

@@ -11,8 +11,8 @@ Zum Spielen von Mods brauchst du nur **RUSE Launcher**. **RUSE Studio** ist zum 
 ## Schritt 1: Den Launcher herunterladen
 
 1. Öffne die Seite der [Launcher-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher).
-2. Das neueste steht oben, markiert mit **Latest** (zum Beispiel *RUSE Launcher 0.4.8.23*).
-3. Scroll darunter zu **Assets** und klicke auf **RUSE-Launcher-Setup-0.4.8.23.exe** (die Versionsnummer ändert sich; nimm
+2. Das neueste steht oben, markiert mit **Latest** (zum Beispiel *RUSE Launcher 1.0.0*).
+3. Scroll darunter zu **Assets** und klicke auf **RUSE-Launcher-Setup-1.0.0.exe** (die Versionsnummer ändert sich; nimm
    die `.exe`, die mit `RUSE-Launcher-Setup` beginnt). Dein Browser lädt sie herunter.
 
 Die anderen Dateien dort (`RUSE-Launcher-notes.json`, *Source code*) brauchst du nicht.
@@ -21,7 +21,7 @@ Die anderen Dateien dort (`RUSE-Launcher-notes.json`, *Source code*) brauchst du
 
 1. Öffne die heruntergeladene Datei (meist in deinem Ordner **Downloads**).
 2. **„Der Computer wurde durch Windows geschützt“?** Klicke auf **Weitere Informationen**, dann auf **Trotzdem
-   ausführen**. Die App ist neu für die Reputationsprüfung von Windows; ihr Code ist öffentlich hier auf GitHub.
+   ausführen**. Die App ist neu für die Reputationsprüfung von Windows.
 3. Klick dich durch das Installationsprogramm. Lass **Eine saubere Kopie der Spieldateien behalten** angehakt: Die Apps
    ändern den Ordner deines Spiels nie, es sei denn, du bittest sie, ihn aus dieser Kopie wiederherzustellen, andere
    Mod-Manager und Änderungen von Hand aber schon, und jedes gemoddete Spiel wird aus diesen Dateien gebaut. Die Kopie
@@ -47,8 +47,8 @@ Die anderen Dateien dort (`RUSE-Launcher-notes.json`, *Source code*) brauchst du
 
 **Aus einer Datei, die jemand geteilt hat:** klicke auf **Mod-Datei hinzufügen…** und wähle die Datei, oder zieh sie auf
 das Fenster. Der Launcher nimmt:
-- `.rusemod`: mit RUSE Studio gemacht;
-- `.rmod`: für den RUSE Mod Manager von LittleGroove gemacht;
+- `.rdepot`: mit RUSE Studio gemacht (ein Studio-Mod von vor 1.0 endet auf `.rusemod` und wird auch angenommen);
+- `.rmod`: ein älterer Mod, beim Hinzufügen in die neue Form gebracht (deine Datei bleibt unverändert);
 - `.zip`: ein gezippter Mod-Ordner.
 
 Er prüft die Datei zuerst: eine Datei, die kein Mod ist oder ein Programm enthält, wird mit Begründung abgelehnt.
@@ -123,7 +123,7 @@ uns in den [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/di
 
 1. Öffne die Seite der [Studio-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio). Das
    Studio ist eine Vorschau, daher sind seine Releases mit **Pre-release** markiert: nimm das neueste.
-2. Klicke unter **Assets** auf **RUSE-Studio-Setup-0.9.8.23.exe** (die neueste Version) und führe es aus wie in Schritt 2.
+2. Klicke unter **Assets** auf **RUSE-Studio-Setup-1.0.0.exe** (die neueste Version) und führe es aus wie in Schritt 2.
 3. Starte **RUSE Studio** und folge dann [[Die erste Mod|Die-erste-Mod]] (10 Minuten).
 
 **Weiter:** [[Mit Freunden spielen|Mit-Freunden-spielen]]

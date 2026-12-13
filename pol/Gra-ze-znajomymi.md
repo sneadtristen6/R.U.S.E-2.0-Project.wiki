@@ -10,9 +10,6 @@ Każdy gracz potrzebuje **tych samych modów w tej samej kolejności**, inaczej 
    nowy zestaw modów z tymi samymi modami w tej samej kolejności.
 4. Wszyscy naciskają **Graj**, a gospodarz przygotowuje grę jak zwykle.
 
-> [!TIP]
-> Tekst ma ten sam format, który kopiuje i czyta RUSE-Mod-Manager, więc znajomi, którzy go używają, też mogą dołączyć.
-
 ## Sprawdź, czy macie tę samą grę: kody gry
 
 **Kod gry** to krótki kod zrobiony z twojej zmodowanej gry: ten sam kod znaczy tę samą grę (tę samą wersję gry, te

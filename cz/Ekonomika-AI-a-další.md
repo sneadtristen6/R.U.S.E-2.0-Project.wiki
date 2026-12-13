@@ -1,8 +1,8 @@
-# Ekonomika, AI a další: nástroje od LittleGroove
+# Ekonomika, AI a další
 
 > **Pro:** moddery · **Potřebujete:** RUSE Studio 0.9.8.1 nebo novější a mod · **Trvá:** jak dlouho chcete
 
-RUSE-Mod-Manager od LittleGroove měl nástroje, které Studio nemělo. Teď jsou ve Studiu, každý ve vašem vlastním modu:
+Tyto nástroje jsou ve Studiu, každý ve vašem vlastním modu:
 změna se tam uloží hned a soubory hry se nikdy nemění.
 
 ## Záložka Nastavení počítače a hráčů

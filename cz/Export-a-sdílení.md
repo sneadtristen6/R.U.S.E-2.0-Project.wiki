@@ -8,7 +8,7 @@
 2. Vyplňte **verzi** (tři čísla, například `1.0.0`), své jméno a řádek o tom, co mod dělá.
 3. Vyberte, kam uložit. Studio jednou sestaví mod na vaší hře, aby zaznamenalo build hry, na kterém vznikl, a jeho
    **otisk** (krátký kód, který je stejný pro každého se stejnými mody), pak uloží jeden soubor:
-   `<your-mod>-<version>.rusemod`.
+   `<your-mod>-<version>.rdepot`.
 
 Ten soubor je vše, co hráč potřebuje: přidá ho v RUSE Launcheru ([[Instalace a hraní|Instalace-a-hraní]]).
 
@@ -29,13 +29,13 @@ Udělali jste mod? Přidejte ho do seznamu a staňte se přispěvatelem. Zálož
 ukazuje mody ze seznamu na [sneadtristen6/Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods) a hráči je instalují
 jedním kliknutím (noví hráči je dostanou nabídnuté při prvním spuštění launcheru):
 
-1. Nahrajte `.rusemod` (nejsnazší je GitHub Release: ve vašem vlastním repozitáři nebo v repozitáři seznamu).
+1. Nahrajte `.rdepot` (nejsnazší je GitHub Release: ve vašem vlastním repozitáři nebo v repozitáři seznamu).
 2. Otevřete pull request do [sneadtristen6/Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods), který přidá záznam
    vašeho modu do `index.toml`: vložte záznam, který ukazuje Sdílejte svůj mód, a do `download` dejte odkaz na soubor.
    Velikost a SHA-256 musí být ty, které ukázal export: launcher odmítne stažení, které nesouhlasí, takže nikdo nemůže
    váš soubor vyměnit za jiný.
 3. Nebo ho zveřejněte v [Discussions > Mods & maps](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)
-   se snímkem obrazovky a tím, co mění (přetáhněte `.rusemod` do příspěvku), a do seznamu ho přidáme za vás.
+   se snímkem obrazovky a tím, co mění (přetáhněte `.rdepot` do příspěvku), a do seznamu ho přidáme za vás.
 
 Cheat nebo testovací nástroj (jednotky zdarma, okamžitá stavba...) dostane štítek `"cheat"`: launcher ho ukáže ve
 vlastní skupině „Cheaty a testovací nástroje (volitelné)“ a nikdy ho nezaškrtne ani nestáhne, pokud to neudělá hráč.
@@ -48,8 +48,7 @@ Přesný formát záznamu:
 
 V nabídce módu ve Studiu **Upravit nainstalovaný mód…** uvádí každý mod, který Launcher má (s polem hledání). Váš
 vlastní otevře svůj projekt. Mod někoho jiného se stane vaší vlastní kopií s vlastním názvem (nemůže převzít název
-originálu): vaše změny jdou do ní a aktualizace originálu je nikdy nesmaže. Mod z RUSE Mod Manageru (`.rmod`) se
-převede ve své kopii, takže jeho změny hodnot se stanou změnami Studia, které můžete dál měnit.
+originálu): vaše změny jdou do ní a aktualizace originálu je nikdy nesmaže.
 
 ## Ukázat složku modu, nebo mod smazat
 
@@ -65,7 +64,7 @@ Programy (`.exe`, `.dll`, skripty, které běží na PC) obě aplikace odmítnou
 
 ## Dobrá praxe
 
-- Ponechte si složku svého modu: `.rusemod` je pro hráče, složka je to, co upravuje Studio.
+- Ponechte si složku svého modu: `.rdepot` je pro hráče, složka je to, co upravuje Studio.
 - Napište do příspěvku, jaké jiné mody váš mod potřebuje nebo s jakými se tluče.
 - Uveďte lidi, na jejichž práci stavíte.
 

@@ -10,9 +10,6 @@ Jeder Spieler braucht **dieselben Mods in derselben Reihenfolge**, sonst passen 
    ein: ein neues Mod-Set mit denselben Mods in derselben Reihenfolge.
 4. Alle drücken auf **Spielen**, und der Host richtet das Spiel wie gewohnt ein.
 
-> [!TIP]
-> Der Text hat dasselbe Format, das RUSE-Mod-Manager kopiert und liest, also können auch Freunde mitspielen, die ihn benutzen.
-
 ## Prüfen, ob ihr dasselbe Spiel habt: Beitrittscodes
 
 Ein **Beitrittscode** ist ein kurzer Code, der aus deinem gemoddeten Spiel gemacht wird: Derselbe Code heißt dasselbe

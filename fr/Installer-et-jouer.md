@@ -12,8 +12,8 @@ cette page).
 ## Étape 1 : télécharger le Launcher
 
 1. Ouvrez la page des [versions du Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher).
-2. La plus récente est en haut, marquée **Latest** (par exemple *RUSE Launcher 0.4.8.23*).
-3. Descendez jusqu'à **Assets** en dessous et cliquez sur **RUSE-Launcher-Setup-0.4.8.23.exe** (le numéro de version
+2. La plus récente est en haut, marquée **Latest** (par exemple *RUSE Launcher 1.0.0*).
+3. Descendez jusqu'à **Assets** en dessous et cliquez sur **RUSE-Launcher-Setup-1.0.0.exe** (le numéro de version
    change ; prenez le `.exe` qui commence par `RUSE-Launcher-Setup`). Votre navigateur le télécharge.
 
 Les autres fichiers (`RUSE-Launcher-notes.json`, *Source code*) ne sont pas nécessaires.
@@ -22,7 +22,7 @@ Les autres fichiers (`RUSE-Launcher-notes.json`, *Source code*) ne sont pas néc
 
 1. Ouvrez le fichier que vous avez téléchargé (en général dans votre dossier **Téléchargements**).
 2. **« Windows a protégé votre ordinateur » ?** Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand
-   même**. L'application est nouvelle pour la vérification de réputation de Windows ; son code est public sur ce GitHub.
+   même**. L'application est nouvelle pour la vérification de réputation de Windows.
 3. Cliquez dans l'installateur. Laissez cochée la case **Garder une copie propre des fichiers de mon jeu** : les
    applications ne modifient jamais le dossier de votre jeu, sauf si vous leur demandez de le restaurer depuis cette
    copie, mais d'autres gestionnaires de mods et des modifications à la main le peuvent, et chaque jeu moddé est
@@ -49,8 +49,8 @@ Les autres fichiers (`RUSE-Launcher-notes.json`, *Source code*) ne sont pas néc
 
 **Depuis un fichier que quelqu'un a partagé :** cliquez sur **Ajouter un fichier de mod…** et choisissez le fichier, ou
 faites-le glisser sur la fenêtre. Le Launcher accepte :
-- `.rusemod` : fait avec RUSE Studio ;
-- `.rmod` : fait pour le RUSE Mod Manager de LittleGroove ;
+- `.rdepot` : fait avec RUSE Studio (un mod du Studio d'avant la 1.0 finit en `.rusemod` et est accepté aussi) ;
+- `.rmod` : un mod plus ancien, refait dans la nouvelle forme quand vous l'ajoutez (votre fichier n'est pas modifié) ;
 - `.zip` : un dossier de mod zippé.
 
 Il vérifie d'abord le fichier : un fichier qui n'est pas un mod, ou qui contient un programme, est refusé avec la raison.
@@ -124,7 +124,7 @@ dites-nous comment ça se passe dans les
 
 1. Ouvrez la page des [versions du Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio). Le
    Studio est un aperçu, donc ses versions sont marquées **Pre-release** : prenez la plus récente.
-2. Sous **Assets**, cliquez sur **RUSE-Studio-Setup-0.9.8.23.exe** (la version la plus récente), lancez-le comme à
+2. Sous **Assets**, cliquez sur **RUSE-Studio-Setup-1.0.0.exe** (la version la plus récente), lancez-le comme à
    l'étape 2.
 3. Lancez **RUSE Studio**, puis suivez [[Votre premier mod|Votre-premier-mod]] (10 minutes).
 

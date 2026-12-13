@@ -1,8 +1,8 @@
-# Wirtschaft, KI und mehr: die Werkzeuge von LittleGroove
+# Wirtschaft, KI und mehr
 
 > **Für:** Modder · **Du brauchst:** RUSE Studio 0.9.8.1 oder neuer und einen Mod · **Dauer:** so lange du willst
 
-Der RUSE-Mod-Manager von LittleGroove hatte Werkzeuge, die das Studio nicht hatte. Jetzt sind sie im Studio, jedes in
+Diese Werkzeuge sind im Studio, jedes in
 deinem eigenen Mod: eine Änderung wird dort sofort gespeichert, und die Dateien des Spiels werden nie angerührt.
 
 ## Reiter KI- und Spielereinstellungen

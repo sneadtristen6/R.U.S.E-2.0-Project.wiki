@@ -11,10 +11,6 @@ Chaque joueur a besoin des **mêmes mods dans le même ordre**, sinon les partie
    texte : un nouvel ensemble de mods avec les mêmes mods dans le même ordre.
 4. Tout le monde appuie sur **Jouer**, et l'hôte prépare la partie comme d'habitude.
 
-> [!TIP]
-> Le texte a le même format que celui que RUSE-Mod-Manager copie et lit, donc les amis qui l'utilisent peuvent aussi
-> se joindre à vous.
-
 ## Vérifier que vous avez le même jeu : les codes de partie
 
 Un **code de partie** est un code court fait à partir de votre jeu moddé : le même code veut dire le même jeu (la même

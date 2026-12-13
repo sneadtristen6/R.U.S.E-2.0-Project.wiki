@@ -11,9 +11,6 @@ Cada jugador necesita **los mismos mods en el mismo orden**, o vuestros juegos n
    texto: un conjunto de mods nuevo con los mismos mods en el mismo orden.
 4. Todos pulsan **Jugar**, y el anfitrión prepara la partida como siempre.
 
-> [!TIP]
-> El texto tiene el mismo formato que copia y lee RUSE-Mod-Manager, así que los amigos que lo usan también pueden unirse.
-
 ## Comprobar que tenéis el mismo juego: los códigos de partida
 
 Un **código de partida** es un código corto hecho a partir de tu juego con mods: el mismo código significa el mismo

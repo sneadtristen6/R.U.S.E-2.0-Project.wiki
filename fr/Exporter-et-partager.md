@@ -8,7 +8,7 @@
 2. Remplissez la **version** (trois nombres, comme `1.0.0`), votre nom et une ligne sur ce que fait le mod.
 3. Choisissez où enregistrer. Le Studio construit le mod une fois sur votre jeu, pour noter la version du jeu sur
    laquelle il a été fait et son **empreinte** (un code court qui est le même pour tous ceux qui ont les mêmes mods), puis
-   enregistre un seul fichier : `<your-mod>-<version>.rusemod`.
+   enregistre un seul fichier : `<your-mod>-<version>.rdepot`.
 
 Ce fichier est tout ce dont un joueur a besoin : il l'ajoute dans RUSE Launcher ([[Installer et jouer|Installer-et-jouer]]).
 
@@ -30,14 +30,14 @@ Vous avez fait un mod ? Ajoutez-le à la liste et devenez contributeur. L'onglet
 montre les mods de la liste de [sneadtristen6/Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods), et les joueurs les
 installent en un clic (les nouveaux joueurs se les voient proposer au premier lancement du Launcher) :
 
-1. Mettez en ligne le `.rusemod` (une Release GitHub est le plus simple : celle de votre propre dépôt, ou celle de la
+1. Mettez en ligne le `.rdepot` (une Release GitHub est le plus simple : celle de votre propre dépôt, ou celle de la
    liste).
 2. Ouvrez une pull request sur [sneadtristen6/Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods) qui ajoute l'entrée
    de votre mod à `index.toml` : collez l'entrée que montre Partagez votre mod et mettez le lien du fichier dans
    `download`. La taille et le SHA-256 doivent être ceux que l'export a montrés : le Launcher refuse un téléchargement qui
    ne correspond pas, donc personne ne peut échanger votre fichier contre un autre.
 3. Ou publiez-le dans [Discussions > Mods & maps](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) avec
-   une capture d'écran et ce qu'il change (faites glisser le `.rusemod` dans le message), et il est ajouté à la liste pour
+   une capture d'écran et ce qu'il change (faites glisser le `.rdepot` dans le message), et il est ajouté à la liste pour
    vous.
 
 Une triche ou un outil de test (unités gratuites, construction instantanée...) reçoit l'étiquette `"cheat"` : le Launcher
@@ -53,8 +53,7 @@ Le format exact de l'entrée :
 Dans le menu Mod du Studio, **Modifier un mod installé…** liste chaque mod qu'a le Launcher (avec une zone de
 recherche). Le vôtre ouvre son projet. Celui de quelqu'un d'autre devient une copie à vous avec son propre nom (elle ne
 peut pas prendre le nom de l'original) : vos changements vont dedans, et une mise à jour de l'original ne les efface
-jamais. Un mod de RUSE Mod Manager (`.rmod`) est converti dans sa copie, donc ses changements de valeurs deviennent des
-changements du Studio que vous pouvez modifier.
+jamais.
 
 ## Afficher le dossier d'un mod, ou supprimer un mod
 
@@ -71,7 +70,7 @@ confiance ([SECURITY.md](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/bl
 
 ## Bonnes pratiques
 
-- Gardez le dossier de votre mod : le `.rusemod` est pour les joueurs, le dossier est ce que le Studio modifie.
+- Gardez le dossier de votre mod : le `.rdepot` est pour les joueurs, le dossier est ce que le Studio modifie.
 - Dites dans votre message de quels autres mods le vôtre a besoin ou avec lesquels il entre en conflit.
 - Citez les personnes sur le travail desquelles vous vous appuyez.
 

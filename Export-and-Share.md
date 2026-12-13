@@ -8,7 +8,7 @@
 2. Fill in the **version** (three numbers, like `1.0.0`), your name and a line about what the mod does.
 3. Pick where to save. The Studio builds the mod once on your game, to record the game build it was made on and its
    **fingerprint** (a short code that's the same for everyone with the same mods), then saves one file:
-   `<your-mod>-<version>.rusemod`.
+   `<your-mod>-<version>.rdepot`.
 
 That file is all a player needs: they add it in RUSE Launcher ([[Install and play|Install-and-Play]]).
 
@@ -28,13 +28,13 @@ Made a mod? Add it to the list and become a contributor. RUSE Launcher's **Suppo
 the list at [sneadtristen6/Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods), and players install them in one
 click (new players get them offered on the launcher's first start):
 
-1. Upload the `.rusemod` (a GitHub Release is easiest: your own repository's, or the list's).
+1. Upload the `.rdepot` (a GitHub Release is easiest: your own repository's, or the list's).
 2. Open a pull request to [sneadtristen6/Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods) that adds your mod's
    entry to `index.toml`: paste the entry Share your mod shows and put the file's link in `download`. The size and
    SHA-256 must be the ones the export showed: the launcher refuses a download that doesn't match, so nobody can swap
    your file for another.
 3. Or post it in [Discussions > Mods & maps](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) with a
-   screenshot and what it changes (drag the `.rusemod` into the post), and it's added to the list for you.
+   screenshot and what it changes (drag the `.rdepot` into the post), and it's added to the list for you.
 
 A cheat or a test tool (free units, instant building...) gets the tag `"cheat"`: the launcher shows it in its own
 group, "Cheats and test tools (optional)", and never ticks or downloads it unless the player does. A new version is a
@@ -47,8 +47,7 @@ The entry's exact format:
 
 In the Studio's mod menu, **Edit an installed mod…** lists every mod the Launcher has (with a search box). Your own
 opens its project. Someone else's becomes a copy of your own with a name of its own (it can't take the original's
-name): your changes go into it, and an update of the original never wipes them. A RUSE Mod Manager mod (`.rmod`) is
-converted in its copy, so its value changes become Studio changes you can change.
+name): your changes go into it, and an update of the original never wipes them.
 
 ## Show a mod's folder, or delete a mod
 
@@ -64,6 +63,6 @@ Programs (`.exe`, `.dll`, scripts that run on a PC) are refused by both apps.
 
 ## Good practice
 
-- Keep your mod folder: the `.rusemod` is for players, the folder is what the Studio edits.
+- Keep your mod folder: the `.rdepot` is for players, the folder is what the Studio edits.
 - Say in your post what other mods yours needs or clashes with.
 - Credit the people whose work you build on.

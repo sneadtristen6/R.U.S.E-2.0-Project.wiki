@@ -11,8 +11,8 @@ You only need **RUSE Launcher** to play mods. **RUSE Studio** is for making them
 ## Step 1: Download the Launcher
 
 1. Open the [launcher releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher) page.
-2. The newest one is at the top, marked **Latest** (for example *RUSE Launcher 0.4.8.23*).
-3. Scroll down to **Assets** under it and click **RUSE-Launcher-Setup-0.4.8.23.exe** (the version number changes; take
+2. The newest one is at the top, marked **Latest** (for example *RUSE Launcher 1.0.0*).
+3. Scroll down to **Assets** under it and click **RUSE-Launcher-Setup-1.0.0.exe** (the version number changes; take
    the `.exe` that starts with `RUSE-Launcher-Setup`). Your browser downloads it.
 
 The other files there (`RUSE-Launcher-notes.json`, *Source code*) aren't needed.
@@ -21,7 +21,7 @@ The other files there (`RUSE-Launcher-notes.json`, *Source code*) aren't needed.
 
 1. Open the file you downloaded (usually in your **Downloads** folder).
 2. **"Windows protected your PC"?** Click **More info**, then **Run anyway**. The app is new to Windows' reputation
-   check; its code is public on this GitHub.
+   check.
 3. Click through the installer. Leave **Keep a clean copy of my game's files** ticked: the apps never change your game's
    folder unless you ask them to restore it from this copy, but other mod managers and hand edits can, and every modded
    game is built from those files. The copy is made the first time the app starts (a few minutes, about as much disk
@@ -46,8 +46,8 @@ downloaded and checked against the list before it goes into your library.
 
 **From a file someone shared:** click **Add a mod file…** and pick the file, or drag it onto the window. The Launcher
 takes:
-- `.rusemod`: made with RUSE Studio;
-- `.rmod`: made for LittleGroove's RUSE Mod Manager;
+- `.rdepot`: made with RUSE Studio (a Studio mod from before 1.0 ends in `.rusemod` and is taken too);
+- `.rmod`: an older mod, remade in the new form when you add it (your file isn't changed);
 - `.zip`: a zipped mod folder.
 
 It checks the file first: a file that isn't a mod, or that holds a program, is refused with the reason.
@@ -122,7 +122,7 @@ close it to close the app. Not tried on Linux yet: please tell us how it goes in
 
 1. Open the [studio releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio) page. The Studio
    is a preview, so its releases are marked **Pre-release**: take the newest.
-2. Under **Assets**, click **RUSE-Studio-Setup-0.9.8.23.exe** (the newest version), run it as in Step 2.
+2. Under **Assets**, click **RUSE-Studio-Setup-1.0.0.exe** (the newest version), run it as in Step 2.
 3. Start **RUSE Studio**, then follow [[Your first mod|Your-First-Mod]] (10 minutes).
 
 **Next:** [[Play with friends|Play-With-Friends]]
