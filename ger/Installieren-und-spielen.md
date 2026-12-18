@@ -3,16 +3,16 @@
 > **Für:** Spieler · **Du brauchst:** R.U.S.E. auf Steam, installiert · **Dauer:** 5 Minuten
 
 **Kurz gesagt:** lade **RUSE-Launcher-Setup** von der Release-Seite herunter, führe es aus, öffne **RUSE Launcher**,
-klicke auf **Unterstützte Mods**, hake einen Mod an und drücke **Installieren**, leg ihn in ein Mod-Set, dann
+hake die gewünschten Mods in **Alle Mods** an, drücke **Zu einem Mod-Set hinzufügen**, dann
 **Spielen**. Jeder Schritt unten sagt genau, wo du klickst.
 
 Zum Spielen von Mods brauchst du nur **RUSE Launcher**. **RUSE Studio** ist zum Erstellen da (siehe Ende dieser Seite).
 
 ## Schritt 1: Den Launcher herunterladen
 
-1. Öffne die Seite der [Launcher-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher).
-2. Das neueste steht oben, markiert mit **Latest** (zum Beispiel *RUSE Launcher 1.0.0*).
-3. Scroll darunter zu **Assets** und klicke auf **RUSE-Launcher-Setup-1.0.0.exe** (die Versionsnummer ändert sich; nimm
+1. Öffne die Seite der [Launcher-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.5).
+2. Das ist *RUSE Launcher 1.0.2.5*, der neueste Launcher.
+3. Scroll darunter zu **Assets** und klicke auf **RUSE-Launcher-Setup-1.0.2.5.exe** (die Versionsnummer ändert sich; nimm
    die `.exe`, die mit `RUSE-Launcher-Setup` beginnt). Dein Browser lädt sie herunter.
 
 Die anderen Dateien dort (`RUSE-Launcher-notes.json`, *Source code*) brauchst du nicht.
@@ -27,7 +27,7 @@ Die anderen Dateien dort (`RUSE-Launcher-notes.json`, *Source code*) brauchst du
    Mod-Manager und Änderungen von Hand aber schon, und jedes gemoddete Spiel wird aus diesen Dateien gebaut. Die Kopie
    wird beim ersten Start der App erstellt (ein paar Minuten, etwa so viel Speicherplatz wie das Spiel).
 4. Starte **RUSE Launcher** (Startmenü oder Verknüpfung auf dem Desktop). Beim ersten Mal **Wählen Sie Ihre Sprache**:
-   eine von elf, die zehn des Spiels und Persisch (فارسی); die Sprachschaltfläche oben ändert sie jederzeit. Er findet
+   eine von elf, die zehn des Spiels und Persisch (فارسی); **Sprache**, als Erstes im Zahnrad oben rechts, ändert sie jederzeit; jeder Weg über **Einstellungen** unten beginnt an diesem Zahnrad. Er findet
    R.U.S.E. selbst über Steam. Sagt er, dass er es nicht kann: **Einstellungen > Spielordner > Ordner wählen…** und
    wähle den Ordner, der `RUSE.exe` enthält (meist `C:\Program Files (x86)\Steam\steamapps\common\R.U.S.E`).
 
@@ -42,8 +42,9 @@ Die anderen Dateien dort (`RUSE-Launcher-notes.json`, *Source code*) brauchst du
 
 ## Schritt 3: Mods holen
 
-**Aus unserer Liste (am einfachsten):** klicke auf **Unterstützte Mods**, hake die Mods an, die du willst, und drücke
-**Installieren**. Jede Datei wird heruntergeladen und mit der Liste abgeglichen, bevor sie in deine Bibliothek kommt.
+**Aus unserer Liste (am einfachsten):** jeder Mod unserer Liste ist eine Zeile in **Alle Mods**. Hake die an, die du
+willst, und drücke **Zu einem Mod-Set hinzufügen**; ist oben eins deiner Mod-Sets gewählt, legt schon der Haken einen
+Mod hinein. Ein Mod, der noch nicht auf deinem PC ist, wird zuerst heruntergeladen und mit der Liste abgeglichen.
 
 **Aus einer Datei, die jemand geteilt hat:** klicke auf **Mod-Datei hinzufügen…** und wähle die Datei, oder zieh sie auf
 das Fenster. Der Launcher nimmt:
@@ -61,8 +62,8 @@ Ein Download, der abgeschnitten ankommt oder die Verbindung verliert, wird noch 
 
 ## Schritt 4: Wählen, was du spielst
 
-1. Ein **Mod-Set** sind die Mods, die du zusammen spielst, in einer Reihenfolge. Klicke auf **Neues Mod-Set…**, füge die
-   Mods hinzu und bring sie in eine Reihenfolge (wenn zwei Mods dasselbe ändern, gewinnt der untere).
+1. Ein **Mod-Set** sind die Mods, die du zusammen spielst, in einer Reihenfolge. Klicke auf **Neues Mod-Set…** (in der Liste oben), hake seine
+   Mods in **Alle Mods** an und bring sie links in eine Reihenfolge (wenn zwei Mods dasselbe ändern, gewinnt der untere).
 2. Lassen sich zwei Mods nicht zusammen spielen, sagt der Launcher dir, welche und warum, bevor du spielst.
 
 ## Schritt 5: Spielen
@@ -121,9 +122,9 @@ uns in den [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/di
 
 ## Mods erstellen: RUSE Studio
 
-1. Öffne die Seite der [Studio-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio). Das
-   Studio ist eine Vorschau, daher sind seine Releases mit **Pre-release** markiert: nimm das neueste.
-2. Klicke unter **Assets** auf **RUSE-Studio-Setup-1.0.0.exe** (die neueste Version) und führe es aus wie in Schritt 2.
+1. Öffne die Seite der [Studio-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6). Das ist
+   *RUSE Studio 1.0.2.6*, das neueste Studio.
+2. Klicke unter **Assets** auf **RUSE-Studio-Setup-1.0.2.6.exe** (die neueste Version) und führe es aus wie in Schritt 2.
 3. Starte **RUSE Studio** und folge dann [[Die erste Mod|Die-erste-Mod]] (10 Minuten).
 
 **Weiter:** [[Mit Freunden spielen|Mit-Freunden-spielen]]
