@@ -3,8 +3,18 @@
 > **For:** modders · **You need:** RUSE Studio 0.9.8.1 or later and a mod · **Takes:** a few minutes
 
 The **Nations** tab gives one of the game's seven nations a new name and flag, to make it another nation: China in
-Italy's place, say. The game keeps seven nations: the one you change keeps its place in the lobby, its build menus,
-and its campaign chapters and Operations.
+Italy's place, say. The one you change keeps its place in the lobby, its build menus, and its campaign chapters and
+Operations. To add a nation beside the seven, see the next part.
+
+## Add a new nation (Studio 1.0.4.0 or later)
+
+1. Open **Nations** and click **Add new country**, at the top.
+2. Type a name, pick the nation to copy and a colour, and click **Add nation**.
+3. Click **Test in game**: it stands in the lobby beside the seven.
+
+It is a whole copy, with every unit, building and card. You can add up to 9 new nations on top of the game's existing 7. Only one mod of a
+set can add nations, and only the last added one can be taken out. **Ruse cards**, on the same tab, says which ruses each
+nation gets, and makes cards of your own: up to 8 effects a card, up to 3 own cards a nation. Known bug: more than 2 effects on one card can go wrong in a match, so keep it to 2 for now.
 
 ## Its name and flag
 
@@ -21,11 +31,10 @@ and its campaign chapters and Operations.
 ## Its units
 
 Its units are changed on the **Units** tab, as always: **New unit…** puts a copy of any unit in its build menus, and
-[[units from other eras|Units-From-Other-Eras]] can join them. What a unit says is on its page, under **Voice** (see
+[[units from other eras|Units-From-Other-Eras]] can join them. What a unit says is on its page, under **Look and sound** (see
 [[Music and sounds|Music-and-Sounds]]).
 
-**All its units at once** (on the Nations tab): **Hide all of <nation>'s units** takes them out of its build menus
-(its buildings stay), **Show them again** puts them back, and you can fill its menus with an era's units of another
+**All its units at once:** click **Change…** beside the nation. In part 3, **Starting units**, **Start it empty** takes them out of its build menus (its buildings stay) and **Keep its units** puts them back. In part 5, **Units**, you can fill its menus with an era's units of another
 nation in one go (every unit ticked with its building picked; untick any, then add). A unit researched from a hidden
 one becomes buyable from the start, and the page says which. A building left with nothing to build is named, with a
 way to give it its own units back. Seen in the game (Italy's units hidden, China's era units in its menus).
